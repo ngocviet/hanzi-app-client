@@ -27,7 +27,7 @@ function Home() {
       <button onClick={() => setShowMeaning(true)}>Hiện nghĩa</button>
 
       <div>
-        <button onClick={next}>Nhớ rồi</button>
+        <button onClick={next}>Nhớ rồii</button>
         <button onClick={next}>Chưa nhớ</button>
       </div>
     </div>
